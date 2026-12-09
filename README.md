@@ -9,8 +9,7 @@
 <p align="left">
   <strong>Currently...</strong>
   <ul>
-    <li>Graduate of Computer Science from the University of Rochester (Class of 2025)</li>
-    <li>Currently working as a Software Engineer</li>
+    <li>working as a Software Engineer</li>
   </ul> 
   </p>
 
