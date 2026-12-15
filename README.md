@@ -1,10 +1,4 @@
-<h1 align="center">┆　┆　┆　┆　┆
-┆　┆  ࣪ ˖☆ ࣪⭑┆ ݁˖ .☆ . ݁ ˖ 
-☆⊹ ࣪ ┆ ˖ ࣪　⊹ ࣪ ★ ⋆.˚  ⊹ ࣪
-   ࣪ ˖⋆˚★ ₊ ⊹　  ࣪˖ ࣪ ₊  ࣪ ˖　
-. ݁　⊹ ࣪ ˖　　　 ࣪ ˖
-　　.  ݁　　　  ݁
-　　. </h1>
+<h1 align="center">˚✧₊⁎(˃ᴗ˂)⁎⁺˳✧</h1>
 <p align="center">
   <img src="https://i.pinimg.com/originals/65/a4/62/65a462b484208b966ba965f88df94fc7.gif" alt="Typing on Keyboard Gif" style="width: 350px;">⠀⠀
 </p>
