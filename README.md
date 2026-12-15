@@ -32,7 +32,7 @@
   <img src="https://custom-icon-badges.demolab.com/badge/Tableau-0176D3?logo=tableau&logoColor=fff" alt=Tableau">
 </p>
 
-<h2 align="center">⚜️ Contact Me ⚜️</h2>
+<h2 align="center">⚜️ Contacts ⚜️</h2>
 <p align="center">
   <a href="mailto: fdembele@u.rochester.edu?subject=Find your contact Via GitHub; Want to connect&body=Hello Fatima, I hope this email finds you well."">
     <img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" height=25>
